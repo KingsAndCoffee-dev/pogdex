@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/KingsAndCoffee-dev/pogdex/main/slang.schema.json",
+  "title": "Pogdex slang lexicon",
+  "description": "Versioned lexicon of creator and streamer slang for on-device title and caption writing. Pogdex is an open stream and Gen Z slang index used by Crema Clip. Definitions must be original wording, not copied from dictionaries.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "updated",
+    "license",
+    "terms"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "updated": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "license": {
+      "type": "string"
+    },
+    "terms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/term"
+      }
+    }
+  },
+  "$defs": {
+    "term": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "term",
+        "meaning",
+        "example_caption",
+        "category",
+        "tone",
+        "safety_tier",
+        "platform_notes",
+        "freshness",
+        "flags",
+        "sources",
+        "added",
+        "updated",
+        "entry_version",
+        "verification"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^slang\\.[a-z0-9_]+\\.[a-z0-9_]+$"
+        },
+        "term": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "meaning": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 280
+        },
+        "example_caption": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "gaming_stream",
+            "gen_z_alpha",
+            "reaction_hype",
+            "coffee_chill"
+          ]
+        },
+        "tone": {
+          "type": "string",
+          "enum": [
+            "hype",
+            "funny",
+            "chill",
+            "sarcastic",
+            "affectionate",
+            "caution"
+          ]
+        },
+        "safety_tier": {
+          "type": "string",
+          "enum": [
+            "safe_everywhere",
+            "safe_limited_monetization"
+          ]
+        },
+        "platform_notes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "youtube",
+            "tiktok",
+            "instagram",
+            "twitch",
+            "kick",
+            "x"
+          ],
+          "properties": {
+            "youtube": {
+              "type": "string"
+            },
+            "tiktok": {
+              "type": "string"
+            },
+            "instagram": {
+              "type": "string"
+            },
+            "twitch": {
+              "type": "string"
+            },
+            "kick": {
+              "type": "string"
+            },
+            "x": {
+              "type": "string"
+            }
+          }
+        },
+        "freshness": {
+          "type": "string",
+          "enum": [
+            "rising",
+            "peak",
+            "fading",
+            "dated",
+            "evergreen"
+          ]
+        },
+        "flags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "aave_origin",
+              "contested",
+              "sexual_undertone",
+              "drug_adjacent",
+              "algospeak",
+              "appropriated_caution",
+              "dated_cringe",
+              "manosphere_adjacent",
+              "harassment",
+              "self_harm",
+              "violent_extremist",
+              "voice_match_only"
+            ]
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "url"
+            ],
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "added": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "updated": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "entry_version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "verification": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "adjusted",
+            "unverified"
+          ]
+        }
+      }
+    }
+  }
+}

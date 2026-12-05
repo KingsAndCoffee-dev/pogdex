@@ -123,6 +123,26 @@ def main() -> int:
             errors.append(f"{prefix}: bad added/updated")
         if not semver_re.match(str(t.get("entry_version", ""))):
             errors.append(f"{prefix}: bad entry_version")
+        # Optional v0.2 fields: validate only when present.
+        if "entry_kind" in t:
+            if t.get("entry_kind") not in props.get("entry_kind", {}).get("enum", ()):
+                errors.append(f"{prefix}: bad entry_kind")
+        if "genres" in t:
+            allowed_g = set(props.get("genres", {}).get("items", {}).get("enum", ()))
+            genres = t.get("genres")
+            if (
+                not isinstance(genres, list)
+                or len(genres) != len(set(genres))
+                or any(g not in allowed_g for g in genres)
+            ):
+                errors.append(f"{prefix}: bad genres")
+        if "signal_type" in t:
+            if t.get("signal_type") not in props.get("signal_type", {}).get("enum", ()):
+                errors.append(f"{prefix}: bad signal_type")
+        if "clip_weight" in t:
+            w = t.get("clip_weight")
+            if not isinstance(w, int) or isinstance(w, bool) or w < -5 or w > 5:
+                errors.append(f"{prefix}: bad clip_weight")
 
     if errors:
         _report(errors)

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/KingsAndCoffee-dev/pogdex/main/slang.schema.json",
   "title": "Pogdex slang lexicon",
-  "description": "Versioned lexicon of creator and streamer slang for on-device title and caption writing. Pogdex is an open stream and Gen Z slang index used by Crema Clip. Definitions must be original wording, not copied from dictionaries.",
+  "description": "Versioned lexicon of creator and streamer slang, plus genre jargon and transcript clip signals, for on-device title writing and highlight detection. Pogdex is an open stream and Gen Z slang index used by Crema Clip. Definitions must be original wording, not copied from dictionaries.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -157,7 +157,11 @@
               "harassment",
               "self_harm",
               "violent_extremist",
-              "voice_match_only"
+              "voice_match_only",
+              "privacy_sensitive",
+              "safety_sensitive",
+              "needs_context",
+              "copyright_risk"
             ]
           }
         },
@@ -200,6 +204,76 @@
             "adjusted",
             "unverified"
           ]
+        },
+        "entry_kind": {
+          "type": "string",
+          "enum": [
+            "genre_jargon",
+            "clip_signal"
+          ],
+          "description": "Optional. genre_jargon is vocabulary for a content type; clip_signal is a spoken phrase or pattern that helps find or trim a clip. Omitted on older slang-only rows."
+        },
+        "genres": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "any",
+              "gaming_general",
+              "fps",
+              "battle_royale",
+              "horror",
+              "speedrun",
+              "fighting",
+              "chess",
+              "strategy",
+              "just_chatting",
+              "irl_general",
+              "irl_travel_walking",
+              "irl_outdoors_fishing",
+              "irl_events_concerts",
+              "irl_fitness_gym",
+              "irl_shopping_unboxing",
+              "irl_driving",
+              "podcast_interview",
+              "reaction",
+              "educational",
+              "commentary_storytime",
+              "comedy_skit",
+              "music",
+              "sports_watchalong",
+              "sports_playbyplay",
+              "cooking"
+            ]
+          },
+          "description": "Optional. Content types where the term is most useful. Omit on older general slang rows, or use any."
+        },
+        "signal_type": {
+          "type": "string",
+          "enum": [
+            "hype",
+            "punchline",
+            "setup",
+            "story_beat",
+            "hot_take",
+            "reveal",
+            "question",
+            "quotable",
+            "fail",
+            "skill_play",
+            "teaching",
+            "emotional",
+            "boundary",
+            "context"
+          ],
+          "description": "Optional. The role of a hit in clip scoring and in/out point selection."
+        },
+        "clip_weight": {
+          "type": "integer",
+          "minimum": -5,
+          "maximum": 5,
+          "description": "Optional. How strongly a transcript or chat hit should move a clip score. Negative weights mark do-not-publish or dead-air boundaries."
         }
       }
     }

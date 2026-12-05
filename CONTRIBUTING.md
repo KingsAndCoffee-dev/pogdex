@@ -18,6 +18,9 @@ Open a pull request against `main`. Keep the change focused: one new term, or a 
 - A first-pass `safety_tier`: `safe_everywhere` or `safe_limited_monetization`
 - Platform notes for all six platforms (use an empty string when there is nothing to say)
 - At least a source hint when you have one (a label and URL)
+- For genre jargon or transcript cues, also try to fill the optional v0.2.0 fields: `entry_kind` (`genre_jargon` or `clip_signal`), `genres`, `signal_type`, and `clip_weight` (-5 to 5)
+
+If you are proposing a change so that an app or model can use the list more reliably, read [AI_USAGE.md](AI_USAGE.md) first.
 
 Maintainers confirm the safety tier against current official platform guidelines before merge.
 

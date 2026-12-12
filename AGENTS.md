@@ -1,5 +1,7 @@
 # Pogdex — Agent & Maintainer Router
 
+Shared rules for every AI: read /Users/stephenkimball/AI-RULES.md and /Users/stephenkimball/FOLDER-MAP.md first.
+
 Pogdex is the public slang lexicon for the **Crema Clip** app. The authoritative release artifacts are `slang.json`, `slang.schema.json`, and `SHA256SUMS`. The lexicon is maintained in ICM (Interpretable Context Methodology) layout as one Markdown record card per term under `terms/`, compiled deterministically into `slang.json` and `SHA256SUMS`.
 
 ## Where Things Live

@@ -4,9 +4,9 @@ Pogdex is an open stream and Gen Z slang index used by Crema Clip. It helps a lo
 
 This repository publishes the public word list, its schema, and a small validator. It is not the Crema Clip app.
 
-## What's in v0.1.0
+## What's in v0.2.0
 
-- `slang.json` — 203 terms (198 `safe_everywhere`, 5 `safe_limited_monetization`)
+- `slang.json` — 205 terms (200 `safe_everywhere`, 5 `safe_limited_monetization`)
 - `slang.schema.json` — the shape of that file
 - `tools/validate_slang.py` — checks a file against the schema (no extra Python packages)
 
@@ -39,7 +39,7 @@ This public list does not include a blocklist. Terms that should not be publishe
 
 ## Versioning
 
-Releases follow semver, tagged like `v0.1.0`:
+Releases follow semver, tagged like `v0.2.0`:
 
 - **MAJOR** — a breaking schema change, or a change to what a safety tier means
 - **MINOR** — new terms, new flags, or a new optional field
@@ -49,7 +49,7 @@ Checksums for the published JSON live in `SHA256SUMS`. Prefer a tagged release (
 
 ## License
 
-- Data (`slang.json` and `slang.schema.json`): [CC BY 4.0](LICENSE-DATA). Credit **Pogdex** and the release version, for example "Pogdex slang lexicon v0.1.0".
+- Data (`slang.json` and `slang.schema.json`): [CC BY 4.0](LICENSE-DATA). Credit **Pogdex** and the release version, for example "Pogdex slang lexicon v0.2.0".
 - Code (the validator and workflows): [MIT](LICENSE).
 
 ## Contributing

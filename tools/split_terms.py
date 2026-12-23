@@ -11,7 +11,7 @@ TOOLS_DIR = Path(__file__).resolve().parent
 if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
 
-import term_card  # noqa: E402
+import term_card
 
 
 def split_terms(root: Path) -> int:

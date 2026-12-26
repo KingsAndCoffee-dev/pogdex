@@ -1,0 +1,4 @@
+TRY models/gemini-4-hydrogen -> HTTP 0 in 270.05s
+FALLBACK because HTTP 0
+TRY models/gemini-3.5-flash-lite -> HTTP 200 in 7.18s
+WROTE out_guide2.md (7545 chars) model=models/gemini-3.5-flash-lite

@@ -1,0 +1,2 @@
+TRY models/gemini-4-hydrogen -> HTTP 200 in 160.13s
+WROTE out_E.md (41513 chars) model=models/gemini-4-hydrogen

@@ -1,6 +1,7 @@
 # Terms — Record Library Catalog
 
-This directory holds the **Record library** for the Pogdex slang lexicon: one human-readable, diff-friendly Markdown card per term, plus top-level metadata and the canonical card template.
+This directory holds the **Record library** for the Pogdex slang lexicon: one human-readable
+diff-friendly Markdown card per term, plus top-level metadata and the canonical card template.
 
 ## Inputs
 
@@ -24,11 +25,14 @@ terms/<category>/<slug>.md
   - `coffee_chill`
   - `reaction_hype`
 - `<slug>` MUST equal the `id` suffix after `slang.<category>.` (lowercase `[a-z0-9_]+`). Example: `slang.gaming_stream.w` lives at `terms/gaming_stream/w.md`.
-- Files and directories prefixed with `_` (`_meta.md`, `_templates/`) and `CONTEXT.md` are structural metadata, not term cards.
+- Files and directories prefixed with `_` (`_meta.md`, `_templates/`) and `CONTEXT.md` are structural metadata
+- not term cards.
 
 ### Lossless Record Card Format
 
-Every card carries **all 15 `slang.json` term fields** plus a zero-padded 4-digit `order` index (`"0001"`, `"0002"`, ...) that preserves the exact array position in `slang.json` without relying on filesystem glob order.
+Every card carries **all 15 `slang.json` term fields** plus a zero-padded 4-digit `order` index (`"0001"`
+`"0002"`
+...) that preserves the exact array position in `slang.json` without relying on filesystem glob order.
 
 | Location in Card | Field | Notes |
 | --- | --- | --- |

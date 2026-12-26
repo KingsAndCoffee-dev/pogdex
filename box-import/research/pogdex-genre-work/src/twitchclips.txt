@@ -1,0 +1,354 @@
+
+Login
+ | 
+Forgot Your Password?
+How to Create, Edit, and Share Clips
+Printable View
+                « 
+Go Back
+Information
+Content
+                                    Information
+Title
+How to Create, Edit, and Share Clips
+URL Name
+how-to-use-clips
+                                    Content
+Body
+How to Create, Edit, and Share Clips
+Did anyone clip that?! Clips allow you and your viewers to capture and share the most uniquely Twitch moments from broadcasts. Post clips of your top stream moments to social media to give new viewers a sense of what your channel is all about and bring them back to your next stream.
+When a clip is created, we auto-generate a portrait version of the clip next to your landscape clip.
+ Landscape clips are best for web, while portrait versions are optimized for mobile. Your portrait clip is automatically cropped to keep your cam and gameplay in frame, and you can accept, adjust, or dismiss the suggestion.
+The clip creator opens as a moveable overlay.
+ You can continue watching your stream while capturing key moments. If you prefer the previous clipping experience, you can switch back using the toggle in the top-right of the clip creator.
+It’s easy to capture great clips for mobile viewing.
+ Edit the portrait layout of any clip once to auto-generate portrait clips to this layout. We follow your portrait layout preference for all future clips made of your channel by you or your viewers. You can adjust layout preferences at any time, as we will default to your latest preference.
+Once the channel owner edits or features a clip, the original viewer cannot make changes to it. This prevents changes being made to clips you have already chosen to feature.
+Viewers can now comment on your clips.
+ Comments let your community react to and discuss your best moments with threaded conversations. Safety protections are on by default, and you can manage access or disable comments in your 
+Clips Settings
+. 
+Learn more about Comments on Clips
+.
+Read on to learn how to create and manage clips, edit them for vertical formats, and share them to social media to promote and grow your channel.
+On this page:
+How to Create Clips
+About Clips Leaderboard
+How to Manage Clips
+How to Edit Clips
+How to Share Clips
+Frequently Asked Questions
+How to Create Clips
+Creating a clip is fast, and preparing it to share on social media is easy. Plus, you can create clips without leaving the stream you're watching
+Click the clip icon (shown above) on a live stream or past broadcast to open the 
+Clip Creator
+. (If watching on mobile, you may need to tap the video for the icon to appear).
+The Clip Creator opens as a movable overlay on the channel page, allowing you to continue watching the stream while creating your clip. You can reposition the Clip Creator anywhere on the page by clicking and dragging the top bar of the overlay.
+Adjust the length of the clip you'd like to create, up to 60 seconds, by using the slider underneath the video player.
+Review your layout and crop suggestion.
+Learn more.
+ When you open the clip editor, you'll see a suggested crop that keeps your cam and gameplay in frame. This works by automatically detecting where your camera and gameplay appear in your stream to suggest the best frame, and does not store face data or perform facial recognition. You can also choose any aspect ratio from landscape (16:9) to portrait (9:16). Accept the suggestion, adjust it, or dismiss it — it's your clip. If your cam or gameplay can't be confidently identified, you'll see a centered crop as a starting point.
+Once you've selected the right moment, give your clip a title and click 
+Publish
+.
+When you open the Clip Creator, the stream audio will automatically be muted so you can focus on the clip audio. You can unmute the stream if needed, but be aware that both audio sources will play simultaneously.
+If you try to navigate away from the page while creating a clip, you'll receive a browser prompt reminding you to save your clip first.
+At clip creation, streamers, editors, and eligible moderators can choose to 
+feature a clip
+. Additionally, streamers control whether a clip can be exported directly to social media accounts, or whether they wish to add that clip to their 
+Stream Recap
+.
+Create Clips with Your Voice
+You can also create clips using your voice while streaming. Say "Twitch, Clip That" out loud during your live broadcast, and Twitch will automatically create a clip for you.
+During your livestream, when a moment happens that you want to say, say "Twitch, Clip That" out loud.
+Twitch captures the moment and generates a clip automatically
+You'll receive a notification letting you know if a clip was generated successfully
+Your clip appears in your Clips Manager, ready to review, edit, or share
+Congrats, you clipped it! You'll receive a clip URL to copy and share your clip with others. You can also directly post your clip from Twitch to TikTok, Youtube, Instagram, or Snapchat to reach a wider audience of potential viewers.
+About Clips Leaderboard
+Streamers can enable a Clips Leaderboard in their channel to showcase the most popular clips being created. Channel owners can manage their leaderboard settings 
+here
+. 
+Learn more.
+Manage Clips in the Clips Manager
+Click 
+here
+ to visit your Clips Manager. In your 
+Clips Manager
+, you can:
+Find your clips, fast
+ - Use the search box to find your clips by title or category. You can also filter for clips by category, who it was clipped by, date range, or if the clip is featured.
+Edit clips you’ve made, clips made by others, and clips you’ve made of other channels
+ – You can re-edit the title, trim, or portrait layout, or add/remove captions of any clips of your own channel by clicking the scissor icon. Once you make edits to clips of your channel, the original clip creator cannot make changes. You can also edit clips you’ve made of other channels, so long as the channel owner has not edited or featured that clip.
+Delete clips you’ve made, clips made by others, and clips you’ve made of other channels 
+ – You can always delete clips of your channel. You can delete clips you’ve made of other channels, so long as the channel owner has not edited or featured that clip.
+Share your clips, clips made by others, and clips you’ve made of other channels
+ - You can directly post clips to your YouTube, TikTok, Instagram, and Snapchat accounts, or share a URL to the clip on other social media platforms. For clips you’ve made of other channels, if the streamer has the setting turned on, you will be able to directly post their clips to social media.
+Some actions like sharing, featuring, or editing clips are impacted by clip settings you set, or set by the clipped channel.
+Clips of My Channel
+Clips I've Created
+Share Clip
+You can share clips of your channel to:
+YouTube
+TikTok
+Instagram
+Snapchat
+You can share links of your clips to:
+X
+Facebook
+Reddit
+Add clips of your channel to your 
+Stream Recap
+.
+You can share clips you’ve created of other channels if the channel owner has allowed you to. 
+Learn more
+.
+You can download landscape or portrait versions of clips of your channel.
+You can download landscape or portrait versions of clips you created.
+Moderation
+You can 
+Time Out
+, or 
+Ban
+ users who create clips. You can also 
+Delete All Clips From Video
+.
+Banning the user prevents them from viewing your live streams.
+-
+View Clip on Channel
+View what your clip looks like on twitch.tv
+View what your clip looks like on twitch.tv
+Edit Clip 
+The scissor icon lets you re-edit the title, trim, or portrait layout of any clips of your channel at any time. 
+Learn more
+.
+You can toggle captions on or off, or edit the caption text, for clips of your channel within 30 days of creation. After 30 days, captions are locked. Clips created via the 
+Clip That Quick Action
+ or 
+Auto Clips
+ include captions by default. For other clips, captions are included if "Add Captions" was selected at creation. Streamers can disable default captions for Auto Clips through 
+Creator Dashboard > Settings > Stream > Clips Settings
+.
+The scissor icon lets you re-edit the title, trim, or portrait layout of any clips you created of someone else's channel, up until the channel owner edits, features or exports the clip themselves
+Feature Clip
+Click this icon to Feature or Unfeature this clip. 
+Learn more
+.
+By default, channel editors can feature clips. Additionally, streamers can allow moderators to feature clips. 
+Learn more
+.
+Delete Clips
+Click this icon to delete this clip. To mass delete clips, select the 
+3 Vertical Dots menu
+ in your Clips Manager, or utilize the checkboxes in the main clip list view.
+You can delete clips you’ve made of other channels up until the channel owner edits, features, or export the clip themselves.
+Landscape and Portrait Clips
+Clips are saved in two formats, landscape and portrait. When reviewing clips in your 
+Clips Manager
+, landscape and portrait versions appear side by side.
+How to Edit Clips
+Use the 
+Clip Editor
+ to re-edit the title, trim, or portrait layout of any clips of your channel at any time. To edit your clips, please visit your 
+Creator Dashboard -> Content -> Clips
+.
+Select a clip from the 
+Clips Manager
+.
+Click 
+Edit
+ (scissors) to open the editor
+When you open the clip editor, your clip starts with an automatic suggested crop applied based on where your cam and gameplay appear in the frame. If the creator has not previously set layout preferences, auto crop is applied by default. If the creator has previously set layout preferences, auto crop is off by default so their preferences are respected. You can accept, adjust, or dismiss the crop at any time.
+To manually edit the layout, select 
+Edit Layout
+ to edit the portrait version of your clip.
+When editing your portrait version clip, select from 2 layouts: Stacked, or Full. Stacked splits your screen into 2 boxes, which is ideal if your stream captures both face cam and gameplay. You can adjust the horizontal line in the Stacked layout to change the size of each box. Full uses 1 box.
+Full Layout
+Stacked Layout
+On the right side of the editor, preview your current layout selections.
+Once you're done editing, 
+Apply
+ changes, and 
+Save Clip
+. If you were editing an existing clip, you'll need to agree to overwrite the existing clip. 
+Editing and Removing Captions
+Clips created via the 
+Clip That Quick Action
+ or 
+Auto Clips
+ include captions by default. For other clips, captions are included if "Add Captions" was selected at creation. You and your channel editors can edit the caption text, or add or remove captions, on any clip of your channel within 30 days of creation. To manage captions on a clip:
+Go to 
+Creator Dashboard > Content > Clips
+Find the clip you want to update
+Toggle captions on or off, or select 
+Edit
+ (pencil) and then 
+Edit Text
+ to correct the caption wording
+Select 
+Save
+ to apply your changes
+When you edit caption text, the updated captions are reviewed by 
+AutoMod
+. You won't see explicit language masked as you type, but it is automatically masked and censored in the final clip.
+After 30 days, captions can no longer be changed on that clip.
+When using the new picture-in-picture clip creator, the portrait layout editing experience works the same way directly within the overlay.
+If a streamer edits a clip of their own channel, that locks the clip from further editing by the viewer who created it.
+How to Share Clips
+You can share clips from any location they can be watched, including your channel page, the Clips Manager, and at the end of clip creation.
+Select the 
+Share
+ button next to the clip and you get the menu of all the ways you can share.
+YouTube Shorts
+Directly post your clips to YouTube Shorts.
+ The title and description fields are pre-populated with recommended text to optimize your post for visibility and drive viewers back to your stream. If you prefer different text, you can replace the recommended text by typing into the field.
+If a streamer has turned on the setting, you can also directly post their clips to your YouTube account. Auto-hashtagging of your Twitch channel name is not supported to YouTube.
+TikTok
+Directly post your clips to TikTok.
+ The title and description fields are pre-populated with recommended text to optimize your post for visibility and drive viewers back to your stream. If you prefer different text, you can replace the recommended text by typing into the field.
+If a streamer has turned on the setting, you can also directly post their clips to your TikTok account. The streamer’s channel name will be auto-hashtagged in your post and it cannot be removed.
+Instagram
+Directly post your clips to Instagram.
+ The title and description fields are pre-populated with recommended text to optimize your post for visibility and drive viewers back to your stream. If you prefer different text, you can replace the recommended text by typing into the field.
+If a streamer has turned on the setting, you can also directly post their clips to your Instagram account. The streamer’s channel name will be auto-hashtagged in your post and it cannot be removed.
+Snapchat
+Directly post your clips to Snapchat Stories or Spotlight.
+If a streamer has turned on the setting, you can also directly post their clips to your Snapchat account.
+X.com / Twitter
+Quickly post a link to your clip, with pre-filled text.
+Facebook
+Quickly post a link to your clip, with pre-filled text.
+Reddit
+Quickly post a link to your clip, with pre-filled text.
+Download Clips
+Download landscape or portrait mode clips.
+If a given clip does not offer a portrait version for download, this means a portrait version has not been created yet for this clip. You can create one by clicking 
+Edit Clip
+, and adjusting the portrait layout using the steps above, and 
+Saving Clip
+.
+Copy Embed Code
+Share clips to your website, by utilizing embed codes. Learn more in our developer portal 
+here
+.
+Clips you and your channel editors make are added to your 
+Stream Recap
+ automatically, unless you've turned this off in your Clips Settings. To add any other clip of your channel, select 
+Add to Recap
+ in your Clips Manager.
+Frequently Asked Questions
+Who can create clips?
+All logged-in viewers and streamers can create clips of any channel, provided that:
+The streamer has enabled clips to be made from their live streams and VODs in their Clips Settings: 
+link.twitch.tv/ClipSettings
+.
+The streamer has not enabled additional clip creation settings, such as Followers-only or Subscribers-only.
+The streamer has not blocked the user attempting to create clips.
+How can I update the aspect ratio of my clips?
+We recently tested the ability for users to edit the aspect ratio of their portrait clips and discovered that Clips that were not 9x16 aspect ratios caused bugs in areas like the Discovery Feed and Stories. We are going to delay the launch of this feature while the team works to find a solution that ensures a smooth experience.
+Why do all my portrait clips appear as landscape clips with black bars behind them?
+If you are seeing this, please go to your Clips Manager and click the scissor icon next to any clip to edit the portrait layout. You only have to do this once and we will save your layout preference for all future clips. This allows portrait clips to automatically generate the most optimal layout for you. You can always update your layout preferences again by editing the portrait clip layout before publishing a clip.
+As a streamer, can I re-edit clips my viewers created of my channel?
+Yes. You can always re-edit the trim, title, and portrait layout of any clip in your Clips Manager.
+You can also toggle captions on or off, or edit the caption text, for any clip of your channel within 30 days of when it was created. After 30 days, captions can no longer be changed.
+Streamers have the ability to control who can make clips of their content. They also see clips you make, and have the ability to ban you or time you out or delete your clip.
+My volume of clips has drastically decreased since the update. Why is that?
+With this change, you may notice the overall number of clips created by viewers decrease. We heard your feedback that a lot of clips are created unintentionally. To create clips, be sure to click “Publish” and include a title. This will help limit accidental clips, leaving only intentional clips so it’s easier for you to find quality clips to share. With that being said, the team is exploring ways to increase the supply of high quality, intentional clips.
+Why are only landscape clips available to download in my Clips Manager?
+If you don't have the option to download a portrait version, that means a portrait version of the clip has not yet been created. 
+To create a portrait version of this clip,
+Edit
+ the clip
+Choose 
+Edit Layout
+, then make a change or adjustment to the captured range of content.
+Apply
+ and 
+Save Changes
+.
+Wait a minute for the newly edited clip to render. Now, you can download this clip in portrait mode.
+What happened to the 'Default to final selections' checkbox for my portrait layout?
+Moving forward, Twitch always remembers your preferences automatically, so you don't have to. If you edit the portrait layout of any clip of your channel, the next time you or your viewers create a clip of your channel the portrait layout will default to your last used settings.
+I don't see the toggle that lets me add my Channel Name overlay to my Clip. Where did it go?
+We have removed the Channel Name overlay with this update. The team is actively evaluating the best ways to showcase your Twitch channel name and looking into making it more customizable, as we heard your feedback that streamers were dissatisfied with the inability to move the logo around and resize.
+One great way streamers can continue adding their channel name on their exported clip is via hashtags. When a viewer posts your clip directly to TikTok, Instagram, or Snapchat, we automatically insert your Twitch channel name as a hashtag so potential viewers know where to find you. Auto-hashtagging on clip export is not supported to YouTube.
+Are viewers able to go back in and edit the Clip they created? What if I don’t want that Clip to change and want it to remain as is?
+Yes a viewer has the same edit functionality as you do for the clips they created. They can go back in and edit the trim, portrait crop, and title. However, the viewer will no longer be able to edit the clip if you have: Featured, edited, exported, or shared a link to it. This is to prevent the clips you care about from being changed.
+As a viewer, why don’t I see the same “Share” options outlined in this article?
+The clip 
+Share
+ menu is smart, and will only show you the options that apply to you. For example, channel owners see TikTok, YouTube, Instagram, or Snapchat in the menu alongside the link sharing options, whereas a viewer would only see link-sharing options if the streamer has enabled this setting.
+Can I create clips on mobile?
+Yes! You should be able to find the 'Clip' button on the top of the stream. Once you click, you'll need to add a title. You can edit the clip before publishing, or save it first and then edit it. Have fun creating cool highlights!
+Can I edit clips on mobile?
+You can trim and title clips during creation on mobile. Portrait clip editing is not yet available on mobile.
+Why can’t I create a clip for a particular live stream?
+There are a few reasons you may get an error if you try to clip a channel.
+This channel cannot be clipped
+ - The streamer has disabled the ability to create clips of their channel generally, or the category they are currently streaming.
+You do not have permission to create a clip
+ - Streamers control who can make clips of their channel. These controls include limiting by follow duration and subscription status.
+Hmm.. Something went wrong
+ - This error is generally caused by technical issues. Click retry, refresh the page, close and re-open the app or browser, disable browser add-ons or extensions, and check your network connection.
+If you attempt to make a clip the first 1:30 of a VOD, you may experience an error or unpredictable behavior.
+As a streamer, how can I recognize Top Clippers in my channel?
+If you have enabled Top Clipper Leaderboards in your channel, your Top Clippers will be automatically displayed at the top of chat. 
+Learn more
+.
+Can I expand the clip creator to full screen?
+Yes. To expand the clip creator to full screen, click the 
+Expand View
+ button in the clip creator overlay to open the clip creation flow in a new tab, and close the clip creation modal on the channel page.
+Can I switch back to the old clipping experience?
+Yes. If you prefer the previous clipping experience, you can switch back by using the toggle in the top-right corner of the clip creator overlay. This will open the clip creation flow in the traditional full-screen format.
+Why does my stream audio mute when I start creating a clip?
+When you open the clip creator, we automatically mute stream audio so you can focus on the clip audio. You can unmute the stream if needed, which will result in both audio sources playing simultaneously.
+What happens if I navigate away from the clip creator, without creating a clip?
+If you try to navigate away from the clip creator while creating a clip, we'll remind you to save your clip first. If you choose to navigate away without saving, your clip will not be saved.
+What happens if an ad starts playing while I'm creating a clip?
+If an ad starts playing while you have the clip creator open, the clip creator will remain open where it was before the ad started playing. The audio that was playing before the ad started will continue to take precedence.
+Can I automatically add clips to my Stream Recap?
+Yes. Clips you and your channel editors make are added to your 
+Stream Recap
+ automatically. This is on by default. To change it, go to 
+Creator Dashboard > Settings > Stream
+ and, under 
+Clips Settings
+, use the 
+Automatically include Clips created by me or my editors in Recaps
+ toggle.
+How do I enable captions for my community?
+Go to 
+Creator Dashboard > Settings > Stream > Clips Settings
+. When enabled, viewers who create clips of your channel will see the option to add captions in the Clip Creator. You can change this setting at any time. Turning it off won't remove captions from clips that were already created with them.
+Clips created via the 
+Clip That Quick Action
+ or 
+Auto Clips
+ include captions by default. The Clips Settings page controls captions for both viewer-created clips and Auto Clips. If you disable this setting, future Auto Clips will be created without captions.
+Auto Clips created before July 14, 2026 have captions permanently embedded in the video and cannot be removed.
+Can I remove captions from a clip after it's been created?
+Yes. You can toggle captions on or off for any clip of your channel within 30 days of when it was created. After 30 days, captions can no longer be changed. Visit your Clips Manager to manage captions.
+Can I edit the caption text on a clip?
+Yes. You and your channel editors can correct the wording of captions on clips of your channel within 30 days of creation. In your Clips Manager, select the clip, choose 
+Edit
+ (pencil), then 
+Edit Text
+ to make your changes and 
+Save
+. Edited captions are reviewed by 
+AutoMod
+. You won't see explicit language masked as you type, but it is automatically masked and censored in the final clip. After 30 days, captions can no longer be changed.
+Why don't I see the "Add Captions" option when creating a clip?
+The "Add Captions" option only appears in the Clip Creator if the streamer has enabled captions for their channel. If you don't see it, the streamer hasn't turned on this setting yet. Clips created via the 
+Clip That Quick Action
+ or 
+Auto Clips
+ include captions by default — you won't see a separate toggle in the Clip Creator for these clip creation methods.
+What is the crop suggestion I see when creating a clip?
+When you create a clip, you'll see a suggested crop that keeps your cam and gameplay in frame. You can accept it, adjust it, or dismiss it. Choose any aspect ratio from landscape (16:9) to portrait (9:16) — empty space is filled with a blur effect. If your cam or gameplay can't be confidently identified, you'll see a centered crop as a starting point.
+What happens if auto crop can't detect my cam?
+If auto crop can't confidently detect a face cam or gameplay region (for example, during IRL streams, music streams, or content without a standard overlay), it defaults to a centered crop at the selected aspect ratio instead of showing a bad suggestion. You can adjust from there or switch to a different ratio.
+Does Auto Crop use facial recognition?
+No. Auto Crop looks to see if a face is in the frame, but does not perform identification or recognition. After the crop is made, no data about your face is saved, stored, or used beyond that moment.
+Powered by

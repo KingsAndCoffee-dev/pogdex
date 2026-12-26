@@ -1,6 +1,7 @@
 # Tools — Deterministic Steps Catalog
 
-Deterministic Python 3 standard-library scripts that split, compile, and validate the Pogdex lexicon. Zero third-party dependencies.
+Deterministic Python 3 standard-library scripts that split, compile, and validate the Pogdex lexicon.
+Zero third-party dependencies.
 
 ## Inputs
 
@@ -22,7 +23,8 @@ Deterministic Python 3 standard-library scripts that split, compile, and validat
 
 - `split_terms.py` -> `terms/<category>/<slug>.md` + `terms/_meta.md`
 - `build_slang.py` -> `slang.json` + `SHA256SUMS`
-- `validate_terms.py` / `validate_slang.py` -> exit code `0` on pass, `1` with offending paths on `stderr` on failure
+- `validate_terms.py` / `validate_slang.py` -> exit code `0` on pass
+- `1` with offending paths on `stderr` on failure
 
 ## Check
 

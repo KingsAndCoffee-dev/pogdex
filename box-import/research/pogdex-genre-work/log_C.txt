@@ -1,4 +1,0 @@
-TRY models/gemini-4-hydrogen -> HTTP 0 in 270.11s
-FALLBACK because HTTP 0
-TRY models/gemini-3.5-flash-lite -> HTTP 200 in 28.22s
-WROTE out_C.md (41401 chars) model=models/gemini-3.5-flash-lite

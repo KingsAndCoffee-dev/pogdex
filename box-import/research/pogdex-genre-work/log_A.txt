@@ -1,6 +1,0 @@
-TRY models/gemini-4-hydrogen -> HTTP 503 in 2.44s
-BACKOFF 25s then retry models/gemini-4-hydrogen once
-RETRY models/gemini-4-hydrogen -> HTTP 0 in 270.09s
-FALLBACK because HTTP 0
-TRY models/gemini-3.5-flash-lite -> HTTP 200 in 41.05s
-WROTE out_A.md (60212 chars) model=models/gemini-3.5-flash-lite

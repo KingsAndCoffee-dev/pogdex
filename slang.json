@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "updated": "2026-12-03",
+  "version": "0.2.0",
+  "updated": "2026-12-21",
   "license": "CC-BY-4.0 (data); accompanying repo code should be MIT",
   "terms": [
     {
@@ -5053,6 +5053,76 @@
       "updated": "2026-12-03",
       "entry_version": "0.1.0",
       "verification": "unverified"
+    },
+    {
+      "id": "slang.gen_z_alpha.larping",
+      "term": "larping",
+      "meaning": "Calling out someone for acting like a fan, expert, or insider of something they only pretend to care about. Borrowed from live-action role-play, it works as a playful accusation of being a poser.",
+      "example_caption": "Bro watched one chess video and now he's larping as a grandmaster.",
+      "category": "gen_z_alpha",
+      "tone": "sarcastic",
+      "safety_tier": "safe_everywhere",
+      "platform_notes": {
+        "youtube": "",
+        "tiktok": "",
+        "instagram": "",
+        "twitch": "",
+        "kick": "",
+        "x": ""
+      },
+      "freshness": "peak",
+      "flags": [],
+      "sources": [
+        {
+          "label": "USA Today, Rachel Hale and Veronica Bravo, Dec 15, 2026: Gen Alpha slang explained",
+          "url": "https://www.usatoday.com/story/life/culture/2026/12/15/gen-alpha-slang-words-explained/92587821007/"
+        },
+        {
+          "label": "The Guardian, George Francis Lee and Harriet Mogie, Dec 19, 2026: UK gen-Z slang guide",
+          "url": "https://www.theguardian.com/society/2026/dec/19/christmas-guide-gen-z-slang"
+        },
+        {
+          "label": "Cheezburger Memebase, Ally Perry, Dec 15, 2026: LARP memes",
+          "url": "https://cheezburger.com/47672837/i-have-no-personality-i-must-larp-20-larp-memes-for-larpers-who-are-roleplaying-their-way-through"
+        },
+        {
+          "label": "Know Your Meme, K.J. Genualdo, Dec 14, 2026: Top Slang Terms of 2026",
+          "url": "https://trending.knowyourmeme.com/editorials/meme-review/kym-review-the-top-slang-terms-of-2026"
+        }
+      ],
+      "added": "2026-12-21",
+      "updated": "2026-12-21",
+      "entry_version": "0.2.0",
+      "verification": "verified"
+    },
+    {
+      "id": "slang.gen_z_alpha.pord",
+      "term": "pord",
+      "meaning": "A made-up third temperature sitting between hot and cold, used as a joke for anything lukewarm, like forgotten coffee or leftovers that sat out too long.",
+      "example_caption": "Forgot my latte on the desk for an hour. It's officially pord now.",
+      "category": "gen_z_alpha",
+      "tone": "funny",
+      "safety_tier": "safe_everywhere",
+      "platform_notes": {
+        "youtube": "",
+        "tiktok": "",
+        "instagram": "",
+        "twitch": "",
+        "kick": "",
+        "x": ""
+      },
+      "freshness": "rising",
+      "flags": [],
+      "sources": [
+        {
+          "label": "Know Your Meme: Pord (added Dec 9, 2026 by K.J. Genualdo)",
+          "url": "https://knowyourmeme.com/memes/pord"
+        }
+      ],
+      "added": "2026-12-21",
+      "updated": "2026-12-21",
+      "entry_version": "0.2.0",
+      "verification": "verified"
     }
   ]
 }

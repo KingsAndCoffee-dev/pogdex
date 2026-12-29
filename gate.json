@@ -1,6 +1,14 @@
 {
   "steps": [
     {
+      "name": "instruction",
+      "fast": true,
+      "run": [
+        "python3",
+        "../project-toolkit/tools/instruction_check.py"
+      ]
+    },
+    {
       "name": "tree",
       "fast": true,
       "run": [
@@ -16,6 +24,52 @@
         "../project-toolkit/tools/secret_scan.mjs",
         "."
       ]
+    },
+    {
+      "name": "lint",
+      "fast": true,
+      "run": [
+        "ruff",
+        "check",
+        "--no-cache",
+        "--select",
+        "F821,F822,F823",
+        "tools"
+      ]
+    },
+    {
+      "name": "generated data",
+      "fast": true,
+      "run": [
+        "python3",
+        "tools/build_slang.py",
+        "--check"
+      ]
+    },
+    {
+      "name": "terms",
+      "fast": true,
+      "run": [
+        "python3",
+        "tools/validate_terms.py"
+      ]
+    },
+    {
+      "name": "slang",
+      "fast": true,
+      "run": [
+        "python3",
+        "tools/validate_slang.py"
+      ]
     }
+  ],
+  "required": [
+    "instruction",
+    "tree",
+    "secrets",
+    "lint",
+    "generated data",
+    "terms",
+    "slang"
   ]
 }
